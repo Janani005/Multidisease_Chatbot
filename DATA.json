@@ -1,0 +1,35 @@
+{
+    "users": [
+        {
+            "Name": "Janani",
+            "Age": 19,
+            "Gender": "female",
+            "Disease": "GERD",
+            "Sympts": [
+                "stomach_pain",
+                "vomiting",
+                "acidity"
+            ]
+        },
+        {
+            "Name": "Janani",
+            "Age": 19,
+            "Gender": "female",
+            "Disease": "Common Cold",
+            "Sympts": [
+                "cough",
+                "runny_nose",
+                "chills",
+                "fatigue",
+                "high_fever",
+                "headache",
+                "swelled_lymph_nodes",
+                "malaise",
+                "throat_irritation",
+                "chest_pain",
+                "loss_of_smell",
+                "muscle_pain"
+            ]
+        }
+    ]
+}
